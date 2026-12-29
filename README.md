@@ -7,3 +7,5 @@ Writes clear conventional commit messages and pull request descriptions from a d
 Use the `/git-commit-craft` command followed by the details the skill needs, or say "Write a commit message for this" or "Make a PR description".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
